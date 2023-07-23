@@ -21,8 +21,8 @@ sondern mehreren bereitgestellt. Meist handelt es sich dabei um
 selbst-hostbare Dienste (mehr dazu in
 [Verfügbarkeit>Dezentralisierung>Selbst-Hosting](#selbst-hosting)).
 
-Beispiele sind der in [Vertraulichkeit>Datenschutz>Sozialer Austausch / Messenger>Sicher Messenger nutzen](../2-Vertraulichkeit#sozialer-austausch--messenger)
-vorgestellte Messenger “Matrix” oder das in [Vertraulichkeit>Anonymität bewahren>Bezahlung](../2-Vertraulichkeit#bezahlung)
+Beispiele sind der in [Vertraulichkeit>Datenschutz>Sozialer Austausch / Messenger>Sicher Messenger nutzen](2-Vertraulichkeit#sozialer-austausch--messenger)
+vorgestellte Messenger “Matrix” oder das in [Vertraulichkeit>Anonymität bewahren>Bezahlung](2-Vertraulichkeit#bezahlung)
 vorgestellte Prinzip der Kryptowährung.
 
 ## Selbst-Hosting
