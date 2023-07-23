@@ -32,7 +32,7 @@ Negativ-Argument sein. Denn bei Diebstahl oder Betrug kann die
 Transaktion nur schwer bestätigt werden und der Verkäufer ermittelt
 werden.
 
-#### Anwendungsmöglichkeiten {#sec:vertraulichkeit_anonymitaet_anwendungsmoeglichkeiten}
+#### Anwendungsmöglichkeiten
 
 Folgende Dienste erlauben anonyme Bezahlung. Jedoch sollten restliche
 Maßnahmen der operativen Sicherheit genutzt werden, um eine Verknüpfung
@@ -66,7 +66,7 @@ Daten im Vordergrund. Wichtige Aspekte für die digitale Operative
 Sicherheit sind hierbei der Datenverkehr und die
 Festplatten-Verschlüsselung.
 
-### HTTPS-Verschlüsselung {#sec:https-verschluesselung}
+### HTTPS-Verschlüsselung
 
 Das "Hypertext Transfer Protocol" (HTTP) ist das Protokoll, welches beim
 Zugriff auf Internetseiten von Browsern genutzt wird. "Hypertext
@@ -83,7 +83,7 @@ Zertifikats-Autorität). Bei Zertifikats-Autoritäten handelt es sich um
 vertraute Firmen, die eine Zertifizierung über die Echtheit der
 Zusammengehörigkeit zwischen Anbieter und Domain ausstellen.
 
-### Datei- und Festplatten-Verschlüsselung {#sec:datei-und-festplatten-verschluesselung}
+### Datei- und Festplatten-Verschlüsselung
 
 Bei der Datei- und Festplatten-Verschlüsselung werden Daten oder die
 gesamte Festplatte verschlüsselt. Ziel ist es, dass Daten bei Entwendung
@@ -126,8 +126,7 @@ sind.
 ### Ende-Zu-Ende-Verschlüsselung
 
 Bei der Ende-Zu-Ende-Verschlüsselung wird die Kommunikation, ähnlich wie
-in [1.2.1](#sec:https-verschluesselung){reference-type="ref"
-reference="sec:https-verschluesselung"}, verschlüsselt, sodass in der
+in [Vertraulichkeit>Datenschutz>HTTPS-Verschlüsselung](#https-verschlüsselung), verschlüsselt, sodass in der
 Theorie nur beide Teilnehmer den Inhalt entschlüsseln können. Hierbei
 ist zu beachten, dass der Schlüssel auf einem anderen Weg vor der
 Instandsetzung der Verschlüsselung ausgetauscht werden muss. Passiert
@@ -160,7 +159,7 @@ Um sich gegen diese Methoden zu schützen, kann man Maßnahmen ergreifen,
 wie auf sicherere Messenger zu wechseln oder Bilder für Künstliche
 Intelligenz unkenntlich zu machen.
 
-##### Messenger {#sec:sozialer-austusch-messenger_anwendungsmoeglichkeiten_messenger}
+##### Messenger
 
 Im Folgenden werden zwei Messenger vorgestellt, die für ihr Einhalten
 der Privatsphäre und Anonymität bekannt sind. Signal ist dabei ein
