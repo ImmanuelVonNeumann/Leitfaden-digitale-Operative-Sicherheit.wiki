@@ -31,17 +31,14 @@ genutzt werden.
 ### Länderauswahl
 
 Die Länderauswahl wurde bereits in
-<a href="#sec:05-ansaessigkeit" data-reference-type="ref"
-data-reference="sec:05-ansaessigkeit">1.1</a> besprochen. Die gleichen
+[Physikalische Sicherheit>Ansässigkeit](#ansässigkeit) besprochen. Die gleichen
 Aspekte sollten auch bei der Serverwahl beachtet werden.
 
 ### Datenverschlüsselung
 
 Ebenso sollten Server mit kritischen Daten, egal ob zuhause oder bei
 einem Hoster, verschlüsselt werden. Es greifen dabei die Informationen
-aus <a href="#sec:datei-und-festplatten-verschluesselung"
-data-reference-type="ref"
-data-reference="sec:datei-und-festplatten-verschluesselung">[sec:datei-und-festplatten-verschluesselung]</a>.
+aus [Vertraulichkeit>Datenschutz>Datei- und Festplatten-Verschlüsselung](../2-Vertrauchlichkeit#festplatten-verschlüsselung).
 
 ## Eavesdropping
 
@@ -57,20 +54,6 @@ Ebenso können Geräte angezapft werden. Momentane WiFi-Standards schützen
 nicht vor Mithörern im selben Netz. Somit sind öffentliche Netze
 anfällig für Abhör-Angriffe.
 
-### Zuhause
-
-Das eigene Zuhause bildet einen sicheren Rückzugsort. Doch selbst dieses
-ist nicht vollkommen sicher. Wie in Abschnitt
-<a href="#sec:03-ueberwachung-der-wohnung" data-reference-type="ref"
-data-reference="sec:03-ueberwachung-der-wohnung">[sec:03-ueberwachung-der-wohnung]</a>
-kann die Wohnung über Fenster von außen eingesehen werden, sowie das
-Ein- und Austreten aus dieser überwacht werden. Ebenso kann diese
-während der Abwesenheit verwanzt werden. Dies war in Abschnitt
-<a href="#sec:03-unvorbereitet-in-feindliche-autokratie-begeben"
-data-reference-type="ref"
-data-reference="sec:03-unvorbereitet-in-feindliche-autokratie-begeben">[sec:03-unvorbereitet-in-feindliche-autokratie-begeben]</a>
-der Fall.
-
 #### Anwendungsmöglichkeiten
 
 Zum Schutz in der Öffentlichkeit können sogenannte “Privacy-Screens”
@@ -80,6 +63,15 @@ zusätzlich zu verschlüsseln. So kann ein Angreifer vor Ort,
 beziehungsweise im Netz, nicht erfahren, mit welchen IP-Adressen
 kommuniziert wird und auch unsichere Protokolle, wie “HTTP” und “DNS”
 sind verschlüsselt.
+
+### Zuhause
+
+Das eigene Zuhause bildet einen sicheren Rückzugsort. Doch selbst dieses
+ist nicht vollkommen sicher. Die Wohnung kann über Fenster von außen eingesehen werden, sowie das
+Ein- und Austreten aus dieser überwacht werden. Ebenso kann diese
+während der Abwesenheit verwanzt werden.
+
+#### Anwendungsmöglichkeiten
 
 Das Zuhause kann zum erhöhten Schutz mit konventioneller
 Sicherheitstechnik wie Kameras und Bewegunsmeldern ausgestattet werden.
