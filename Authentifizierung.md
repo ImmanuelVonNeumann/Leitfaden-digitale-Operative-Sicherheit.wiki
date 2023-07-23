@@ -7,7 +7,7 @@ eines Nutzers.
 
 Im Folgenden werden zwei Authentifizierungs-Methoden aufgezeigt:
 Passwort und Zwei-Faktor-Authentifizierung. Bei der Methode
-"Zwei-Faktor-Authentifizierung" handelt es sich um eine Gruppe aus
+“Zwei-Faktor-Authentifizierung” handelt es sich um eine Gruppe aus
 mehreren Methoden.
 
 ### Passwort
@@ -35,51 +35,46 @@ Folgende Probleme können hierbei entstehen:
 
 Diese Methoden können dabei helfen:
 
-Leichte Varianz
+Leichte Varianz  
+Hier wird das gleiche Passwort mehrfach genutzt, jedoch werden den
+Seiten entsprechend Anhängsel gebildet, die an das Passwort angehangen
+werden. Damit wird vor *Credential-Stuffing*[^1] geschützt.
 
-:   Hier wird das gleiche Passwort mehrfach genutzt, jedoch werden den
-    Seiten entsprechend Anhängsel gebildet, die an das Passwort
-    angehangen werden. Damit wird vor *Credential-Stuffing*[^1]
-    geschützt.
+Eselsbrücken  
+Hierbei wird ein Passwort aus einer Eselsbrücke gebildet. Also ein Satz,
+welcher heruntergebrochen wird. Beispielsweise, indem nur die ersten
+Buchstaben der Wörter genutzt werden. Dies soll helfen, Passwörter nicht
+zu vergessen.
 
-Eselsbrücken
+Eselsbrücken können mit *Leichter Varianz* verbunden werden, indem das
+Anhängsel aus einem Satz besteht, welches zu der jeweiligen Branche oder
+Firma passt.
 
-:   Hierbei wird ein Passwort aus einer Eselsbrücke gebildet. Also ein
-    Satz, welcher heruntergebrochen wird. Beispielsweise, indem nur die
-    ersten Buchstaben der Wörter genutzt werden. Dies soll helfen,
-    Passwörter nicht zu vergessen.
+Passwortmanager  
+Passwortmanager speichern alle Passwörter an einem Ort. Dies erleichtert
+die Passwortnutzung enorm und erlaubt somit auch zufällig-generierte
+Passwörter zu nutzen.
 
-    Eselsbrücken können mit *Leichter Varianz* verbunden werden, indem
-    das Anhängsel aus einem Satz besteht, welches zu der jeweiligen
-    Branche oder Firma passt.
+Da es sich hierbei aber um eine zentrale Ablage aller Login-Daten
+handelt, sind diese von großem Wert für Kriminelle. Daher werden diese
+meist mit einem Master-Passwort und weiteren Schutzmaßnahmen versehen.
 
-Passwortmanager
-
-:   Passwortmanager speichern alle Passwörter an einem Ort. Dies
-    erleichtert die Passwortnutzung enorm und erlaubt somit auch
-    zufällig-generierte Passwörter zu nutzen.
-
-    Da es sich hierbei aber um eine zentrale Ablage aller Login-Daten
-    handelt, sind diese von großem Wert für Kriminelle. Daher werden
-    diese meist mit einem Master-Passwort und weiteren Schutzmaßnahmen
-    versehen.
-
-    Ebenso können Passwortmanager statt in der Cloud lokal genutzt
-    werden. Dies schützt vor Angriffen aus dem Internet, verringert
-    jedoch den Komfort durch fehlende Synchronisation auf Geräten.
+Ebenso können Passwortmanager statt in der Cloud lokal genutzt werden.
+Dies schützt vor Angriffen aus dem Internet, verringert jedoch den
+Komfort durch fehlende Synchronisation auf Geräten.
 
 #### Anwendungsmöglichkeiten
 
 Hierbei folgt eine Liste aus bekannten Passwortmanagern mit der
 Kennzeichnung, ob diese lokal oder in der Cloud operieren.
 
--   Bitwarden (cloud, lokal)
+- Bitwarden (cloud, lokal)
 
--   Dashlane (cloud)
+- Dashlane (cloud)
 
--   Lastpass (cloud)
+- Lastpass (cloud)
 
--   Keypass (lokal)
+- Keypass (lokal)
 
 ### Zwei-Faktor-Authentifizierung
 
@@ -88,22 +83,19 @@ handelt sich hierbei um einen Sammelbegriff mehrerer
 Umsetzungsmöglichkeiten. Diese lassen sich meist in die folgenden drei
 Punkte einteilen:
 
-Wissen
+Wissen  
+Informationen, die nur die authentifizierte Person kennen soll. Dies
+stellt durch das Passwort die meistgenutzte Anwendungsart dar.
 
-:   Informationen, die nur die authentifizierte Person kennen soll. Dies
-    stellt durch das Passwort die meistgenutzte Anwendungsart dar.
+Besitz  
+Gegenstände, die man besitzt. Sie bilden eine wichtige Schnittstelle
+zwischen digitaler und physikalischer Welt und eignen sich somit ideal
+für einen komfortablen zweiten Faktor. Vor allem, wenn nur die digitale
+Sicherheit im Vordergrund steht.
 
-Besitz
-
-:   Gegenstände, die man besitzt. Sie bilden eine wichtige Schnittstelle
-    zwischen digitaler und physikalischer Welt und eignen sich somit
-    ideal für einen komfortablen zweiten Faktor. Vor allem, wenn nur die
-    digitale Sicherheit im Vordergrund steht.
-
-Biometrie
-
-:   Hierbei handelt es sich um Eigenschaften wie zum Beispiel den
-    Fingerabdruck, der Iris oder dem Gesicht.
+Biometrie  
+Hierbei handelt es sich um Eigenschaften wie zum Beispiel den
+Fingerabdruck, der Iris oder dem Gesicht.
 
 Wichtig zu wissen ist, dass die beiden letzten Punkte sehr anfällig für
 physikalische Attacken sind. So haben die Beispiele der
@@ -120,41 +112,41 @@ erläuterten Bereiche
 
 ##### Wissen
 
--   Kennwörter\
-    Wie in [1.1.1](###password) erklärt.
+- Kennwörter  
+  Wie in <a href="#sec:passwort" data-reference-type="ref"
+  data-reference="sec:passwort">1.1.1</a> erklärt.
 
--   Verstecke\
-    Hierbei können Passwörter, Tokens oder ähnliches aufgeschrieben und
-    an einem verstecken Ort aufbewahrt werden.\
-    Man sollte hierbei beachten, dass öffentliche Orte keine Sicherheit
-    gewährleisten, da diese von Jederman gefunden werden können. Es
-    sollte bei der Anwendung dieser Methode entsprechend zusätzlich
-    darauf geachtet werden, dass keine Rückschlüsse auf Nutzbarkeit der
-    Daten an den jeweiligen Orten zu finden sind.
+- Verstecke  
+  Hierbei können Passwörter, Tokens oder ähnliches aufgeschrieben und an
+  einem verstecken Ort aufbewahrt werden.  
+  Man sollte hierbei beachten, dass öffentliche Orte keine Sicherheit
+  gewährleisten, da diese von Jederman gefunden werden können. Es sollte
+  bei der Anwendung dieser Methode entsprechend zusätzlich darauf
+  geachtet werden, dass keine Rückschlüsse auf Nutzbarkeit der Daten an
+  den jeweiligen Orten zu finden sind.
 
 ##### Besitz
 
--   Smartphone\
-    Die meistbekannte Anwendungsart für Smartphones ist der "Time-based
-    One-time Password-Algorithm" (zu deutsch:
-    Zeitbasierter-Einmalpasswort-Algorithmus). Dabei werden kurze
-    Passwörter auf dem Smartphone generiert, welche anschließend manuell
-    zur Authentifizierung eingegeben werden. Es wurde jedoch auch ein
-    neuer einheitlicher Standard von großen Technikfirmen namens
-    "Passkey" vorgestellt. Damit können Nutzer ihr Smartphone (inklusive
-    Biometrie-Sicherung) einfach als Sicherheitsschlüssel nutzen.
+- Smartphone  
+  Die meistbekannte Anwendungsart für Smartphones ist der “Time-based
+  One-time Password-Algorithm” (zu deutsch:
+  Zeitbasierter-Einmalpasswort-Algorithmus). Dabei werden kurze
+  Passwörter auf dem Smartphone generiert, welche anschließend manuell
+  zur Authentifizierung eingegeben werden. Es wurde jedoch auch ein
+  neuer einheitlicher Standard von großen Technikfirmen namens “Passkey”
+  vorgestellt. Damit können Nutzer ihr Smartphone (inklusive
+  Biometrie-Sicherung) einfach als Sicherheitsschlüssel nutzen.
 
--   Sicherheitsschlüssel\
-    Hierbei handelt es sich um Geräte, meist in der Größe eine
-    Schlüssels, die mittels eines Datenspeichers und etablierten
-    Protokollen wie "WebAuthn" als Token zur Authentifizierung genutzt
-    werden können.
+- Sicherheitsschlüssel  
+  Hierbei handelt es sich um Geräte, meist in der Größe eine Schlüssels,
+  die mittels eines Datenspeichers und etablierten Protokollen wie
+  “WebAuthn” als Token zur Authentifizierung genutzt werden können.
 
-    -   Yubikey
+  - Yubikey
 
-    -   Google Titan
+  - Google Titan
 
-    -   Kensington
+  - Kensington
 
 ##### Biometrie
 
@@ -163,11 +155,11 @@ Natur leicht einsehbar sind. Somit kann dieses Sicherheitsmerkmal leicht
 erbeutet werden und es hängt an der jeweiligen Umsetzung, Nachahmungen
 auszuschließen.
 
--   Fingerabdruck
+- Fingerabdruck
 
--   Augen
+- Augen
 
--   Gesicht
+- Gesicht
 
 [^1]: Credential-Stuffing ist das Ausnutzen von gleichen Passwörtern bei
     mehreren Webseiten. Werden Passwörter einer Webseite geknackt, so
