@@ -113,8 +113,7 @@ erläuterten Bereiche
 ##### Wissen
 
 - Kennwörter  
-  Wie in <a href="#sec:passwort" data-reference-type="ref"
-  data-reference="sec:passwort">1.1.1</a> erklärt.
+  Wie in [Authentifizierung>Methoden>Passwort](#passwort) erklärt.
 
 - Verstecke  
   Hierbei können Passwörter, Tokens oder ähnliches aufgeschrieben und an
