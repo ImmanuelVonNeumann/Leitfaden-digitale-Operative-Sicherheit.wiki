@@ -1,17 +1,11 @@
 # Menschliche Fehler
 
 Menschliche Fehler sind ein meist vernachlässigter Teil der digitalen
-Operativen Sicherheit. Schlussendlich können beide Defizite der
-Zwischenfälle aus
-<a href="#sec:anforderungsanalyse" data-reference-type="ref"
-data-reference="sec:anforderungsanalyse">[sec:anforderungsanalyse]</a>
-teilweise auf menschliche Fehler zurückgeführt werden.
+Operativen Sicherheit.
 
-Vor Allem Kleinkriminelle, wie im Beispiel aus
-<a href="#sec:klein-kriminelle" data-reference-type="ref"
-data-reference="sec:klein-kriminelle">[sec:klein-kriminelle]</a>, können
+Vor Allem Kleinkriminelle, können
 oftmals durch ihr Prahlen und menschliche Fehler beziehungsweise
-Tolpatschigkeit auf ihre echte Identität zurückgeführt werden.
+Tollpatschigkeit auf ihre echte Identität zurückgeführt werden.
 
 ## Täuschung
 
@@ -39,15 +33,6 @@ Konsequenzen, Personen oder Vereinigungen (bsp.: Firmen oder Behörden).
 Oftmals werden zu viele Informationen veröffentlicht, womit diese
 Personen genug Wissen für ungewollte Konsequenzen sammeln können.
 
-Im unter <a href="#sec:klein-kriminelle" data-reference-type="ref"
-data-reference="sec:klein-kriminelle">[sec:klein-kriminelle]</a>
-beschriebenen Fall waren es Discord[^2]-Nachrichten. Ebenso wurden in
-<a href="#sec:03-bayrob-offenlegen-von-nuetzlichem-wissen"
-data-reference-type="ref"
-data-reference="sec:03-bayrob-offenlegen-von-nuetzlichem-wissen">[sec:03-bayrob-offenlegen-von-nuetzlichem-wissen]</a>
-die Ermittler unterschätzt und verspottet, was taktisches Wissen
-offenlegte und die Ermittler potentiell anspornte.
-
 ## Trägheit
 
 Trägheit führt ebenso zu ungewollten Konsequenzen. Vor Allem in
@@ -73,4 +58,4 @@ distanziert werden um nicht überheblich zu agieren.
     Mittelpunkt gestellt und Schwachstellen, wie Trägheit,
     Tollpatschigkeit und Empathie ausgenutzt.
 
-[^2]: Discord ist ein soziales Netzwerk, meist von Spielern genutzt.
+[^2]: Discord ist ein soziales Netzwerk, meist von Online-Spielern genutzt.
