@@ -19,17 +19,10 @@ nachfolgend aufgezeigt werden.
 Bei der Dezentralisierung werden Dienste nicht von einer Entität,
 sondern mehreren bereitgestellt. Meist handelt es sich dabei um
 selbst-hostbare Dienste (mehr dazu in
-<a href="#sec:self-hosting" data-reference-type="ref"
-data-reference="sec:self-hosting">1.2</a>).
+[Verfügbarkeit>Dezentralisierung>Selbst-Hosting](#selbst-hosting)).
 
-Beispiele sind der in <a
-href="#sec:sozialer-austusch-messenger_anwendungsmoeglichkeiten_messenger"
-data-reference-type="ref"
-data-reference="sec:sozialer-austusch-messenger_anwendungsmoeglichkeiten_messenger">[sec:sozialer-austusch-messenger_anwendungsmoeglichkeiten_messenger]</a>
-vorgestellte Messenger “Matrix” oder das in
-<a href="#sec:vertraulichkeit_anonymitaet_anwendungsmoeglichkeiten"
-data-reference-type="ref"
-data-reference="sec:vertraulichkeit_anonymitaet_anwendungsmoeglichkeiten">[sec:vertraulichkeit_anonymitaet_anwendungsmoeglichkeiten]</a>
+Beispiele sind der in [Vertraulichkeit>Datenschutz>Sozialer Austausch / Messenger>Sicher Messenger nutzen](../2-Vertraulichkeit#sozialer-austausch--messenger)
+vorgestellte Messenger “Matrix” oder das in [Vertraulichkeit>Anonymität bewahren>Bezahlung](../2-Vertraulichkeit#bezahlung)
 vorgestellte Prinzip der Kryptowährung.
 
 ## Selbst-Hosting
