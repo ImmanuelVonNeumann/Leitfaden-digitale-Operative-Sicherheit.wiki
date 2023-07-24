@@ -2,42 +2,42 @@
 
 ## Inhaltsverzeichnis
 
-- [Authentifizierung](Authentifizierung)
+- [Authentifizierung](1‐Authentifizierung)
 
-  - [Methoden](Authentifizierung#methoden)
+  - [Methoden](1‐Authentifizierung#methoden)
 
-- [Integrität](Integrität)
+- [Vertraulichkeit](2-Vertraulichkeit)
 
-  - [Signierung](Integrität#signierung)
+  - [Anonymität bewahren](2-Vertraulichkeit#anonymität-bewahren)
 
-- [Menschliche Fehler](Menschliche-Fehler)
+  - [Datenschutz](2-Vertraulichkeit#datenschutz)
 
-  - [Täuschung](Menschliche-Fehler#täuschung)
+  - [Sozialer Austausch / Messenger](2-Vertraulichkeit#sozialer-austausch--messenger)
 
-  - [Unterdrucksetzung](Menschliche-Fehler#unterdrucksetzung)
+- [Verfügbarkeit](3-Verfügbarkeit)
 
-  - [Unterschätzung](Menschliche-Fehler#unterschätzung)
+  - [Dezentralisierung](3-Verfügbarkeit#dezentralisierung)
 
-  - [Trägheit](Menschliche-Fehler#trägheit)
+  - [Selbst-Hosting](3-Verfügbarkeit#selbst-hosting)
 
-- [Physikalische Sicherheit](Physikalische-Sicherheit)
+- [Integrität](4-Integrität)
 
-  - [Ansässigkeit](Physikalische-Sicherheit#ansässigkeit)
+  - [Signierung](4-Integrität#signierung)
 
-  - [Serverbetrieb](Physikalische-Sicherheit#serverbetrieb)
+- [Menschliche Fehler](5-Menschliche-Fehler)
 
-  - [Eavesdropping](Physikalische-Sicherheit#eavesdropping)
+  - [Täuschung](5-Menschliche-Fehler#täuschung)
 
-- [Verfügbarkeit](Verfügbarkeit)
+  - [Unterdrucksetzung](5-Menschliche-Fehler#unterdrucksetzung)
 
-  - [Dezentralisierung](Verfügbarkeit#dezentralisierung)
+  - [Unterschätzung](5-Menschliche-Fehler#unterschätzung)
 
-  - [Selbst-Hosting](Verfügbarkeit#selbst-hosting)
+  - [Trägheit](5-Menschliche-Fehler#trägheit)
 
-- [Vertraulichkeit](Vertraulichkeit)
+- [Physikalische Sicherheit](6-Physikalische-Sicherheit)
 
-  - [Anonymität bewahren](Vertraulichkeit#anonymität-bewahren)
+  - [Ansässigkeit](6-Physikalische-Sicherheit#ansässigkeit)
 
-  - [Datenschutz](Vertraulichkeit#datenschutz)
+  - [Serverbetrieb](6-Physikalische-Sicherheit#serverbetrieb)
 
-  - [Sozialer Austausch / Messenger](Vertraulichkeit#sozialer-austausch--messenger)
+  - [Eavesdropping](6-Physikalische-Sicherheit#eavesdropping)
