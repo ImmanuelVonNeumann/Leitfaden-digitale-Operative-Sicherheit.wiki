@@ -2,9 +2,9 @@
 
 ## Inhaltsverzeichnis
 
-- [Authentifizierung](1‐Authentifizierung)
+- [Authentifizierung](1-Authentifizierung)
 
-  - [Methoden](1‐Authentifizierung#methoden)
+  - [Methoden](1-Authentifizierung#methoden)
 
 - [Vertraulichkeit](2-Vertraulichkeit)
 
