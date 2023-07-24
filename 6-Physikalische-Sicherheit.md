@@ -38,7 +38,7 @@ Aspekte sollten auch bei der Serverwahl beachtet werden.
 
 Ebenso sollten Server mit kritischen Daten, egal ob zuhause oder bei
 einem Hoster, verschlüsselt werden. Es greifen dabei die Informationen
-aus [Vertraulichkeit>Datenschutz>Datei- und Festplatten-Verschlüsselung](../2-Vertrauchlichkeit#festplatten-verschlüsselung).
+aus [Vertraulichkeit>Datenschutz>Datei- und Festplatten-Verschlüsselung](../wiki/2-Vertrauchlichkeit#festplatten-verschlüsselung).
 
 ## Eavesdropping
 
